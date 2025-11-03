@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving Academy - Contact</title>
+    <link rel="stylesheet" href="css/stylingsheet.css">
+</head>
+<body>
+      <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo">Driving <span>Academy</span></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html" class="active">Contact</a>
+        <button id="theme-toggle-4" class="btn small" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container pad-top">
+    <h1 class="page-title">Contact & Booking</h1>
+    <p class="page-subtitle">Complete the form below — we will confirm by email.</p>
+
+    <div class="grid-2 contact-grid">
+      <div class="card">
+        <form id="contactForm" class="form" onsubmit="return validateContactForm()">
+          <div class="form-row">
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+              <option value="">Select a course…</option>
+              <option value="beginner">Beginner Essentials</option>
+              <option value="advanced">Advanced Skills</option>
+              <option value="highway">Highway & Night</option>
+              <option value="defensive">Defensive Driving</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="date">Preferred date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-row">
+            <label for="time">Preferred time</label>
+            <input type="time" id="time" name="time" required />
+          </div>
+
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-row">
+            <label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Anything we should know?"></textarea>
+          </div>
+
+          <button class="btn primary" type="submit">Submit Booking</button>
+        </form>
+      </div>
+
+      <div class="card map-card">
+        <h3>Our Location</h3>
+        <!--Map embed implementation -->
+        <iframe
+          title="Driving Academy Map"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d5890.460941692545!2d28.040466843432952!3d-26.19236263050359!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1saf!2sza!4v1761573857718!5m2!1saf!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          width="100%"
+          height="280"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+        </iframe>
+
+        <p style="margin-top:12px"><strong>Phone:</strong> 012 897 6751<br><strong>Email:</strong> drivingacademy@gmail.com<br><strong> Address:</strong> 122-106 Joubert St, Johannesburg 0098</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Driving Academy</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+    
+</body>
+</html>
